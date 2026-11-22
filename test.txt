@@ -1,3 +1,10 @@
-Bonjour 0123456
-Tout le monde
-Tout le monde
+
+A
+Bonjour
+42
+Ceci est une ligne volontairement beaucoup plus longue que le buffer.
+ 
+Une ligne avec des espaces en début et en fin.    
+ 
+FIN
+

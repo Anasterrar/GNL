@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   main.c                                             :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: annaoui <annaoui@learner.42.tech>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/18 03:13:57 by annaoui           #+#    #+#             */
-/*   Updated: 2026/11/20 09:58:37 by annaoui          ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   main.c                                            :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/18 03:13:57 by annaoui          #+#    #+#              */
+/*   Updated: 2026/11/22 07:00:07 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,20 +14,54 @@
 
 int	main(void)
 {
-	int		fd;
-	char	*next_line;
+	int		fd = open("test.txt", O_RDONLY);
+	char	*line;
 
-	fd = open("test.txt", O_RDONLY);
 	if (fd == -1)
 		return (1);
-	next_line = get_next_line(fd);
-	printf("%s", next_line);
-	free(next_line);
-	next_line = get_next_line(fd);
-	printf("%s", next_line);
-	free(next_line);
-	next_line = get_next_line(fd);
-	printf("%s", next_line);
-	free(next_line);
+	/*-----------1------------*/
+	line = get_next_line(fd);
+	printf("%s", line);
+	free(line);
+	/*-----------2------------*/
+	line = get_next_line(fd);
+	printf("%s", line);
+	free(line);
+	/*-----------2------------*/
+	line = get_next_line(fd);
+	printf("%s", line);
+	free(line);
+	/*-----------3------------*/
+	line = get_next_line(fd);
+	printf("%s", line);
+	free(line);
+	/*-----------4------------*/
+	line = get_next_line(fd);
+	printf("%s", line);
+	free(line);
+	/*-----------5------------*/
+	line = get_next_line(fd);
+	printf("%s", line);
+	free(line);
+	/*-----------6------------*/
+	line = get_next_line(fd);
+	printf("%s", line);
+	free(line);
+	/*-----------7------------*/
+	line = get_next_line(fd);
+	printf("%s", line);
+	free(line);
+	/*-----------8------------*/
+	line = get_next_line(fd);
+	printf("%s", line);
+	free(line);
+	/*-----------9------------*/
+	line = get_next_line(fd);
+	printf("%s", line);
+	free(line);
+	/*-----------10------------*/
+	line = get_next_line(fd);
+	printf("%s", line);
+	free(line);
 	return (0);
 }

@@ -1,26 +1,16 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   get_next_line_utils.c                              :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: annaoui <annaoui@learner.42.tech>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/18 03:13:48 by annaoui           #+#    #+#             */
-/*   Updated: 2026/11/20 09:02:51 by annaoui          ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   get_next_line_utils.c                             :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/18 03:13:48 by annaoui          #+#    #+#              */
+/*   Updated: 2026/11/21 01:08:28 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "get_next_line.h"
-
-int	ft_strlen(char *str)
-{
-	int	i;
-
-	i = 0;
-	while (str[i])
-		i++;
-	return (i);
-}
 
 int	it_contains_endline(char *buff)
 {
@@ -36,57 +26,36 @@ int	it_contains_endline(char *buff)
 	return (-1);
 }
 
-char	*ft_strdup(char *src)
+int	ft_strlen(char *str)
+{
+	int	i;
+
+	i = 0;
+	while (str[i])
+		i++;
+	return (i);
+}
+
+char	*ft_strljoin(char *s1, char *s2, int l2)
 {
 	int		i;
-	char	*dup;
+	int		len;
+	char	*joined;
 
-	if (!src)
+	if (l2 < 0 || !s2 || (!s1 && !s2))
 		return (NULL);
-	dup = malloc(sizeof(char) * (ft_strlen(src) + 1));
-	if (!dup)
+	len = l2;
+	if (s1)
+		len += ft_strlen(s1);
+	joined = malloc(sizeof(char) * (len + 1));
+	if (!joined)
 		return (NULL);
 	i = 0;
-	while (src[i])
-	{
-		dup[i] = src[i];
-		i++;
-	}
-	dup[i] = '\0';
-	return (dup);
-}
-
-char	*ft_strcpy(char *dest, char *src)
-{
-	int	i;
-
-	i = 0;
-	while (src[i])
-	{
-		dest[i] = src[i];
-		i++;
-	}
-	dest[i] = '\0';
-	return (dest);
-}
-
-char	*ft_strlcat(char *dest, char *src, int n)
-{
-	int	i;
-	int	y;
-
-	i = 0;
-	if (!dest || !src || n < 1)
-		return (NULL);
-	while (dest[i])
-		i++;
-	y = 0;
-	while (src[y] && y < n)
-	{
-		dest[i] = src[y];
-		i++;
-		y++;
-	}
-	dest[i] = '\0';
-	return (dest);
+	while (s1 && s1[i])
+		joined[i++] = s1[i];
+	len = 0;
+	while (s2[len] && len < l2)
+		joined[i + len++] = s2[len];
+	joined[i + len] = '\0';
+	return (joined);
 }
