@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   get_next_line.h                                    :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: annaoui <annaoui@learner.42.tech>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/18 03:12:48 by annaoui           #+#    #+#             */
-/*   Updated: 2026/11/20 06:53:21 by annaoui          ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   get_next_line.h                                   :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/18 03:12:48 by annaoui          #+#    #+#              */
+/*   Updated: 2026/11/22 07:06:18 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@
 # include <stdio.h>
 
 # ifndef BUFF_SIZE
-#  define BUFF_SIZE 5
+#  define BUFF_SIZE 7
 # endif
 
 char	*get_next_line(int fd);
