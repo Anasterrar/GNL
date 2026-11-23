@@ -6,7 +6,7 @@
 /*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/18 03:13:35 by annaoui          #+#    #+#              */
-/*   Updated: 2026/11/22 08:24:01 by annaoui         ###   ########.fr        */
+/*   Updated: 2026/11/23 16:20:14 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,6 @@ int		it_contains_endline(char *buff);
 
 char	*update_line(char *line, char *buff, char **last, ssize_t numread)
 {
-	int		l;
 	int		endline;
 	char	*updated_line;
 
