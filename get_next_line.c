@@ -6,7 +6,7 @@
 /*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/18 03:13:35 by annaoui          #+#    #+#              */
-/*   Updated: 2026/11/23 16:20:14 by annaoui         ###   ########.fr        */
+/*   Updated: 2026/11/23 17:13:03 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ int		ft_strlen(char *str);
 char	*ft_strljoin(char *s1, char *s2, int l2);
 int		it_contains_endline(char *buff);
 
-char	*update_line(char *line, char *buff, char **last, ssize_t numread)
+static char	*update_line(char *line, char *buff, char **last, ssize_t numread)
 {
 	int		endline;
 	char	*updated_line;
@@ -39,7 +39,7 @@ char	*update_line(char *line, char *buff, char **last, ssize_t numread)
 	return (updated_line);
 }
 
-char	*setup_line(char *line, char **last)
+static char	*setup_line(char *line, char **last)
 {
 	int		endline;
 	int		len;
