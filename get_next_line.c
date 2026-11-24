@@ -6,7 +6,7 @@
 /*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/18 03:13:35 by annaoui          #+#    #+#              */
-/*   Updated: 2026/11/23 17:13:03 by annaoui         ###   ########.fr        */
+/*   Updated: 2026/11/24 03:12:44 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -92,3 +92,21 @@ char	*get_next_line(int fd)
 	}
 	return (line);
 }
+/*
+#include "get_next_line.h"
+
+int	main(void)
+{
+char	*line;
+
+line = get_next_line(0);
+while (line != NULL)
+{
+printf("-\n%s", line);
+free(line);
+line = get_next_line(0);
+}
+return (0);
+}
+
+*/
